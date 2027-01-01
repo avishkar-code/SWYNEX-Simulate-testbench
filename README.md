@@ -17,30 +17,6 @@ The project uses the fictional practice dataset supplied as part of the SWYNEX V
 - Identify PASS and FAIL conditions.
 - Document assumptions, decisions, and limitations.
 
-## 3. Project Structure
-
-```text
-SWYNEX-Simulate-testbench/
-│
-├── README.md
-│
-├── src/
-│   └── design.sv
-│
-├── testbench/
-│   └── testbench.sv
-│
-├── data/
-│   └── practice-data.csv
-│
-├── validation/
-│   └── validation.csv
-│
-└── evidence/
-    ├── T3_Testbench.png
-    └── T3_Simulation.png
-```
-
 ## 4. Controller Logic
 
 The digital controller follows the Boolean expression:
