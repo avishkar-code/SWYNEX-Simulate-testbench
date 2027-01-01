@@ -17,7 +17,7 @@ The project uses the fictional practice dataset supplied as part of the SWYNEX V
 - Identify PASS and FAIL conditions.
 - Document assumptions, decisions, and limitations.
 
-## 4. Controller Logic
+## 3. Controller Logic
 
 The digital controller follows the Boolean expression:
 
@@ -27,7 +27,7 @@ The output becomes HIGH (1) only when reset is LOW (0), enable is HIGH (1), and 
 
 For all other input combinations, the output remains LOW (0).
 
-## 5. Testbench Implementation
+## 4. Testbench Implementation
 
 A SystemVerilog testbench was developed to verify the digital controller.
 
@@ -39,7 +39,7 @@ The testbench:
 - Displays PASS or FAIL for each test case.
 - Calculates the total number of passed and failed cases.
 
-## 6. Simulation Setup
+## 5. Simulation Setup
 
 | Parameter | Details |
 |---|---|
@@ -50,7 +50,7 @@ The testbench:
 | Number of Test Cases | 16 |
 | Simulation Delay | 10 ns per test case |
 
-## 7. Validation
+## 6. Validation
 
 The validation process compares the expected output from the supplied dataset with the observed simulation output.
 
@@ -64,7 +64,7 @@ Three important test conditions include:
 
 Detailed validation results are available in `validation/validation.csv`.
 
-## 8. Assumptions and Decisions
+## 7. Assumptions and Decisions
 
 - The supplied practice dataset contains fictional test inputs.
 - All input signals are considered binary (0 or 1).
@@ -73,20 +73,20 @@ Detailed validation results are available in `validation/validation.csv`.
 - A 10 ns delay is used between consecutive test cases.
 - No real client data or production systems are used.
 
-## 9. Limitations
+## 8. Limitations
 
 - The project is simulation-based and does not involve physical FPGA hardware.
 - Only the 16 supplied binary test cases are evaluated.
 - Physical timing characteristics and hardware behaviour are not evaluated.
 - The simulation does not represent a real-world client implementation.
 
-## 10. Evidence
+## 9. Evidence
 
 Simulation screenshots and validation evidence are available in the `evidence/` directory.
 
 The screenshots demonstrate the testbench implementation and simulation output.
 
-## 11. Conclusion
+## 10. Conclusion
 
 The project demonstrates the simulation and validation of a digital controller using SystemVerilog.
 
